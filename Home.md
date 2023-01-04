@@ -1,6 +1,6 @@
 ## Welcome to the MML wiki!
 
-U ovom projektu će biti materijal koji dodatno koristimo u nastavi na predmetu **Matematičke osnove mašinskog učenja** na [Master akademskim studijama](http://www.ftn.uns.ac.rs/n1477868602/viimu_2021), [Fakultet tehničkih nauka](http://www.ftn.uns.ac.rs/), [Univerzitet Novi Sad](https://www.uns.ac.rs/).
+U ovom projektu će biti materijal koji dodatno koristimo u nastavi na predmetu **Matematičke osnove mašinskog učenja** na [Master akademskim studijama Veštačka inteligencija i mašinsko učenje](http://www.ftn.uns.ac.rs/n1477868602/viimu_2021), [Fakultet tehničkih nauka](http://www.ftn.uns.ac.rs/), [Univerzitet Novi Sad](https://www.uns.ac.rs/).
 
 Osnovna literatura za ovaj predmet je [MML-BOOK](https://github.com/mml-book/mml-book.github.io). Dodatna literatura je [Deep Learning](https://www.deeplearningbook.org/).
 
