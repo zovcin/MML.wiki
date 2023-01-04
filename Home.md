@@ -4,7 +4,6 @@ U ovom projektu će biti materijal koji dodatno koristimo u nastavi na predmetu 
 
 Osnovna literatura za ovaj predmet je [MML-BOOK](https://github.com/mml-book/mml-book.github.io) [PDF](https://github.com/mml-book/mml-book.github.io/blob/master/book/mml-book.pdf). Dodatna literatura je [Deep Learning](https://www.deeplearningbook.org/).
 
-Gradivo se sastoji iz 3 dela. Svaki se polaže pismeno (na kolokvimumima i pismenom ispitu) i usmeno na usmenom ispitu. Detalje o polaganju možete videti na [stranici predmeta](https://nblok306.ftn.uns.ac.rs/~zoran/?page_id=3267).
-
+Gradivo se sastoji iz 3 dela. Svaki se polaže pismeno (na kolokvijumima i / ili na pismenom ispitu) i usmeno na usmenom ispitu. Detalje o polaganju možete videti na [stranici predmeta](https://nblok306.ftn.uns.ac.rs/~zoran/?page_id=3267).
 
 
